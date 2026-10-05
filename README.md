@@ -14,7 +14,7 @@ Professional mobile repair booking website built for clients in Chitral, Pakista
 - Database: JSON file storage
 
 ## Live Demo
-Coming soon...
+https://fast-mobile-repair-chitral.vercel.app/
 
 ## Contact
 Developer: Ali NodeJS  
